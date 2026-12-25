@@ -6,7 +6,7 @@ export default function App() {
 
   useEffect(() => {
     getHealth()
-      .then((data) => setMessage(`Server status: ${data.status}`))
+      .then((data) => setMessage(`Server status: ${data.status} (${data.app})`))
       .catch(() => setMessage("Cannot reach the server"));
   }, []);
 
